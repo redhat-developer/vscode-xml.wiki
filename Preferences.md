@@ -10,7 +10,8 @@ xml.server.vmargs:
   if there is a system proxy or
 
   `
-  -Dhttp.proxyHost=<proxy_host> -Dhttp.proxyPort=<proxy_port> -Dhttp.proxyUser=<user> -Dhttp.proxyPassword= 
-  <password> -Dhttps.proxyHost=<proxy_host> -Dhttps.proxyPort=<proxy_port> 
+  -Dhttp.proxyHost=<proxy_host> -Dhttp.proxyPort=<proxy_port> -Dhttp.proxyUser=<user>  
+  -Dhttp.proxyPassword= <password> -Dhttps.proxyHost=<proxy_host>  
+  -Dhttps.proxyPort=<proxy_port> 
   ` 
   
