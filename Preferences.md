@@ -37,8 +37,3 @@
   -Dhttp.proxyPassword= <password> -Dhttps.proxyHost=<proxy_host> -Dhttps.proxyPort=<proxy_port> 
   ```
   
-## Schema Caching
-
-  Schemas defined in XML Documents are cached locally for speed improvements.
-
-  They are stored in `~/.lsp4xml/`.
