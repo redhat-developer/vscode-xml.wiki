@@ -1,1 +1,2 @@
 [Preferences](Preferences)
+[Caching](Caching)
