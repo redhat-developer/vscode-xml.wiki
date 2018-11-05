@@ -36,4 +36,19 @@
   -Dhttp.proxyHost=<proxy_host> -Dhttp.proxyPort=<proxy_port> -Dhttp.proxyUser=<user>
   -Dhttp.proxyPassword= <password> -Dhttps.proxyHost=<proxy_host> -Dhttps.proxyPort=<proxy_port> 
   ```
+
+## Catalogs
+
+  Can be accessed through `xml.catalogs`.
+
+  Catalogs describe a mapping between external entity references and locally cached equivalents.
+
+  The format should include local files and look like:
+
+  ```json
+  "catalogs": [
+    "catalog.xml",
+    "catalog2.xml"
+  ]
+  ```
   
