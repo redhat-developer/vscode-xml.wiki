@@ -1,2 +1,3 @@
-[Preferences](Preferences)  
-[Caching](Caching)
+[Home](Home)  
+* [Preferences](Preferences)  
+* [Caching](Caching)
