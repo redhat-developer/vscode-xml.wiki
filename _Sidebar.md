@@ -2,4 +2,4 @@
 * [Preferences](Preferences)  
 * [Caching](Caching)
 * [Formatting](Formatting)
-* [Auto Closing Tags](Auto Closing Tags)
+* [AutoClosingTags](AutoClosingTags)
