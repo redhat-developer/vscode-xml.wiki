@@ -3,3 +3,4 @@
 * [Caching](Caching)
 * [Formatting](Formatting)
 * [AutoClosingTags](AutoClosingTags)
+* [Troubleshooting](Troubleshooting)
