@@ -54,7 +54,7 @@
 
 ## Formatting
 
-See the [Formatting page](../Formatting).
+See the [Formatting page](Formatting).
 
 
   
