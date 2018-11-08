@@ -51,4 +51,10 @@
     "catalog2.xml"
   ]
   ```
+
+## Formatting
+
+See the [Formatting page](../Formatting).
+
+
   
