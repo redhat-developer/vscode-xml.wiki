@@ -2,7 +2,7 @@
 
 ### xml.format.splitAttributes :  
 
-  Set to true to split node attributes onto multiple lines during formatting. Defaults to false.
+  Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
 
   ```xml
   <project a="1" b="2" c="3"></project>
@@ -19,7 +19,7 @@
 
 ### xml.format.joinCDATALines :  
 
-  Set to true to join lines in CDATA content during formatting. Defaults to false.
+  Set to `true` to join lines in CDATA content during formatting. Defaults to `false`.
   ```xml
   <![CDATA[This
   is
@@ -35,7 +35,7 @@
 
 ### xml.format.joinContentLines : 
 
-  Set to true to join lines in node content during formatting. Defaults to false.
+  Set to `true` to join lines in node content during formatting. Defaults to `false`.
   ```xml
   <project>
     This
@@ -50,7 +50,7 @@
 ***
 ### xml.format.joinCommentLines : 
 
-  Set to true to join lines in comments during formatting. Defaults to false.
+  Set to `true` to join lines in comments during formatting. Defaults to `false`.
   ```xml
   <!-- This
   is
@@ -65,4 +65,4 @@
 ***
 ### xml.format.enabled : 
 
-  Enable/disable formatting.
+  Set to `false` to disable XML formatting. Defaults to `true`.
