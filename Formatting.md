@@ -1,5 +1,9 @@
 ## Formatting
 
+### xml.format.enabled : 
+
+  Set to `false` to disable XML formatting. Defaults to `true`. 
+***
 ### xml.format.splitAttributes :  
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
@@ -62,14 +66,11 @@
   ```xml
   <!-- This is my comment -->
   ```
-***
-### xml.format.enabled : 
-
-  Set to `false` to disable XML formatting. Defaults to `true`.  
+ 
 ***
 ### xml.format.spaceBeforeEmptyCloseTag : 
 
-  Set to `true` insert space before end of self closing tag. \nExample:\n  <tag/> -> <tag />
+  Set to `true` to insert a space before the end of self closing tags. \nExample:\n  <tag/> -> <tag />
   ```xml
   <tag/>
   ```
