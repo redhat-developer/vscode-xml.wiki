@@ -65,4 +65,15 @@
 ***
 ### xml.format.enabled : 
 
-  Set to `false` to disable XML formatting. Defaults to `true`.
+  Set to `false` to disable XML formatting. Defaults to `true`.  
+***
+### xml.format.spaceBeforeEmptyCloseTag : 
+
+  Set to `true` insert space before end of self closing tag. \nExample:\n  <tag/> -> <tag />
+  ```xml
+  <tag/>
+  ```
+  after format, becomes...
+  ```xml
+  <tag />
+  ```
