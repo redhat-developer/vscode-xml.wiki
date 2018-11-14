@@ -70,7 +70,7 @@
 ***
 ### xml.format.spaceBeforeEmptyCloseTag : 
 
-  Set to `true` to insert a space before the end of self closing tags. \nExample:\n  <tag/> -> <tag />
+  Set to `true` to insert a space before the end of self closing tags.  Defaults to `true`
   ```xml
   <tag/>
   ```
