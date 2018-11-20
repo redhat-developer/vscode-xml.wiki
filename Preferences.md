@@ -51,6 +51,21 @@
     "catalog2.xml"
   ]
   ```
+## Grammar
+
+  Can be accessed through: `xml.problems.noGrammar`
+
+  When there are issues with grammar constraints like (Catalogs or Associations not properly configured)  
+  you can set message severity of the message the client will receive.
+
+  Options:  
+
+*  ignore  
+*  hint **(default)**
+*  info  
+*  warning  
+*  error  
+
 
 ## Formatting
 
