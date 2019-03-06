@@ -37,19 +37,18 @@
   ```
 ***
 
-### xml.format.joinContentLines : 
+### xml.format.preserveEmptyContent : 
 
-  Set to `true` to join lines in node content during formatting. Defaults to `false`.
+  Set to `true` to preserve empty whitespace content.
   ```xml
-  <project>
-    This
-    is
-     Content
-  </project>
+  <project>    </project>
+
+  <a> </a>
   ```
   becomes...
   ```xml
-  <project>This is Content </project>
+  <project>    </project>
+  <a> </a>
   ```
 ***
 ### xml.format.joinCommentLines : 
