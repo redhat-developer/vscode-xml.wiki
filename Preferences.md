@@ -66,6 +66,14 @@
 *  warning  
 *  error  
 
+## Server Cache Path
+
+Set custom path for cached schemas (eg: XSD).
+The path must be absolute, and works with the '~' shortcut for the home directory.
+
+eg: `~/cache/.lsp4xmlCache`
+
+The default path is: `~/.lsp4xml`.
 
 ## Formatting
 
