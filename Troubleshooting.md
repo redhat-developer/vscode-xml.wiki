@@ -12,5 +12,5 @@ You can check if the server is not working in VSCode by going to:
 You can kill the process by: 
 
  1) Run 'jps' command in terminal
- 2) Check if multiple instances of 'org.eclipse.lsp4xml-all.jar'
+ 2) Check if multiple instances of 'org.eclipse.lemminx-uber.jar'
  3) Run 'kill -9 ...' all instances
