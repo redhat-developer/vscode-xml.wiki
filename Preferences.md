@@ -71,9 +71,9 @@
 Set custom path for cached schemas (eg: XSD).
 The path must be absolute, and works with the '~' shortcut for the home directory.
 
-eg: `~/cache/.lsp4xmlCache`
+eg: `~/cache/.lemminxCache`
 
-The default path is: `~/.lsp4xml`.
+The default path is: `~/.lemminx`.
 
 ## Formatting
 
