@@ -73,7 +73,38 @@
   ```xml
   <tag/>
   ```
-  after format, becomes...
+  becomes...
   ```xml
   <tag />
+  ```
+
+***
+
+### files.insertFinalNewline : 
+
+  Set to `true` to insert a final newline at the end of the document.  Defaults to `false`
+  ```xml
+  <a><a/>
+  ```
+  becomes...
+  ```xml
+  <a><a/>
+
+  ```
+
+***
+
+### files.trimFinalNewlines : 
+
+  Set to `true` to trim final newlines at the end of the document.  Defaults to `false`
+  ```xml
+  <a><a/>
+
+
+
+
+  ```
+  becomes...
+  ```xml
+  <a><a/>
   ```
