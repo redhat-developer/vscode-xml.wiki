@@ -4,6 +4,33 @@
 
   Set to `false` to disable XML formatting. Defaults to `true`. 
 ***
+
+### xml.format.emptyElements
+
+Expand/collapse empty elements. Available values are `ignore`, `collapse` and `expand`. Defaults to `ignore`.
+An empty elements is an elements which is empty or which contains only white spaces.
+
+Set to `collapse` to collapse empty elements during formatting.
+
+  ```xml
+  <example attr="value" ></example>
+  ```
+  becomes...
+  ```xml
+    <example attr="value" />
+  ```
+
+Set to `expand` to expand empty elements during formatting.
+
+  ```xml
+  <example attr="value" />
+  ```
+  becomes...
+  ```xml
+   <example attr="value" ></example>
+  ```
+***
+
 ### xml.format.splitAttributes :  
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
