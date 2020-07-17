@@ -26,7 +26,7 @@ To do that:
 
 You can see the [vscode-xml-maven](https://github.com/angelozerr/vscode-xml-maven) sample which registers custom maven completion [MavenCompletionParticipant](https://github.com/angelozerr/lsp4xml-extensions-maven/blob/master/org.eclipse.lsp4xml.extensions.maven/src/main/java/org/eclipse/lsp4xml/extensions/maven/MavenCompletionParticipant.java#L28) for scope:
 
-![VScode XML Maven](images/vscode-xml-maven.gif)
+![VScode XML Maven](https://github.com/redhat-developer/vscode-xml/images/vscode-xml-maven.gif)
 
 ## XML extension API (TypeScript)
 
