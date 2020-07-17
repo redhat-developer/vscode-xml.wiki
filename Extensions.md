@@ -1,3 +1,7 @@
+# Extensions
+
+[vscode-xml](https://github.com/redhat-developer/vscode-xm) can be extended to manage custom behavior like custom completion, validation (with Java) and managing some settings with TypeScript API.
+
 ## Custom XML Extensions (Java)
 
 The [LemMinX - XML Language Server](https://github.com/eclipse/lemminx) can be extended to support custom completion, hover, validation, rename, etc by using the [Java Service Provider Interface (SPI)](https://www.baeldung.com/java-spi) mechanism. vscode-xml provides the ability use your custom XML support provider, by adding external jars to the XML language server's classpath.
@@ -24,6 +28,6 @@ You can see the [vscode-xml-maven](https://github.com/angelozerr/vscode-xml-mave
 
 ![VScode XML Maven](images/vscode-xml-maven.gif)
 
-## API (TypeScript)
+## XML extension API (TypeScript)
 
-TODO
+See PR https://github.com/redhat-developer/vscode-xml/pull/292
