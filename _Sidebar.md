@@ -2,6 +2,5 @@
 * [Preferences](Preferences)  
 * [Caching](Caching)
 * [Formatting](Formatting)
-* [AutoClosingTags](AutoClosingTags)
 * [Troubleshooting](Troubleshooting)
 * [Extensions](Extensions)
