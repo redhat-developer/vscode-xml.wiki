@@ -1,5 +1,5 @@
 [Home](Home)  
-* [How to validate XML with a grammar (XSD/DTD)?](XMLValidation)
+* [XML Validation](XMLValidation)
 * [Preferences](Preferences)  
 * [Caching](Caching)
 * [Formatting](Formatting)
