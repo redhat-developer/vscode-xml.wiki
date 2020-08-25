@@ -1,5 +1,6 @@
 Welcome to the vscode-xml wiki!
 
+ * [XML Validation](XMLValidation): How to validate XML with a grammar (XSD/DTD)?
  * [Preferences](Preferences): More info on available VSCode preferences.  
  * [Caching](Caching): More info on schema caching.  
  * [Formatting](Formatting): More info on the available formatting preferences.  
