@@ -1,4 +1,4 @@
-# XML validation
+# XML Validation
 
 ## XML Syntax Errors
 
