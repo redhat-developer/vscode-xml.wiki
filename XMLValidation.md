@@ -63,7 +63,7 @@ The Quick Fix will generate the XSD file and bind it to the XML using the chosen
 
 ### xsi:noNamespaceSchemaLocation
 
-To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use `xsi:noNamespaceSchemaLocation` strategy like this:
+To bind the XML file `foo.xml` with the XSD file `foo.xsd`, you can use the `xsi:noNamespaceSchemaLocation` strategy like this:
 
 ```xml
 <foo
@@ -75,7 +75,7 @@ To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use `xsi:noNames
 
 ### xsi:schemaLocation
 
-The `xsi:schemaLocation` is used when the XSD file defines a `targetNamespace="http://foo"` in XSD
+The `xsi:schemaLocation` strategy is used when the XSD file defines a `targetNamespace="http://foo"` in the root element of the XSD:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -92,7 +92,7 @@ The `xsi:schemaLocation` is used when the XSD file defines a `targetNamespace="h
 </xs:schema>
 ```
 
-After that you can bind the XSD like this:
+You can bind the XSD like this:
 
 ```xml
 <foo
