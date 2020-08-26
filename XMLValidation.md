@@ -43,11 +43,11 @@ with the XSD `foo.xsd` file (in the same folder as foo.xml) :
 </xs:schema>
 ```
 
-to benefit with validation, completion, hover based on XSD:
+to benefit frm validation, completion, hover based on the XSD:
 
 ![XML Grammar Error](images/validation/XMLGrammarError.png)
 
-To associate your XML with a XSD grammar you can use several strategies:
+To associate your XML document with an XSD grammar, you can use several strategies:
 
  * [xsi:noNamespaceSchemaLocation](#xsinonamespaceschemalocation)
  * [xsi:schemaLocation](#xsischemalocation)
@@ -55,11 +55,11 @@ To associate your XML with a XSD grammar you can use several strategies:
  * [XML catalog with XSD](#XML-catalog-with-XSD)
  * [XML file association](#XML-file-association)
 
-If you have a XML without XSD, you can generate it with `Quick Fix` (code action):
+If you have an XML without an XSD, you can generate the XSD with a `Quick Fix` (code action):
 
 ![Generate XSD](images/validation/GenerateXSD.gif)
 
-The Quick Fix will generate the XSD file and the chosen strategy to bind your XSD.
+The Quick Fix will generate the XSD file and bind it to the XML using the chosen strategy.
 
 ### xsi:noNamespaceSchemaLocation
 
