@@ -1,16 +1,196 @@
-vscode-xml provides the capability to report XML syntax error when the XML is broken:
+# XML validation
 
-But you can validate too your XML with a grammar (XSD, DTD). To do that you must associate your XML with a grammar. Once you did that, you benefit with:
+## XML syntax error
 
- * XML validation based on the grammar.
- * XML completion based on the grammar.
- * XML hover based on the grammar to show documentation.
+[vscode-xml](https://github.com/redhat-developer/vscode-xml) provides the capability to `report XML syntax errors` when the XML is not valid:
 
-To associate your XML with a grammar you can use several strategies:
+![XML Syntax Error](images/validation/XMLSyntaxError.png)
 
- * xsi:noNamespaceLocation for XSD
- * xsi:schemaLocation for XSD
- * DOCTYPE for DTD
- * [xml-model](https://www.w3.org/TR/xml-model/) processing instruction for XSD, DTD
- * XML catalog for XSD, DTD
- * XML file association for XSD (DTD is not supported for the moment, see [issue 184](https://github.com/redhat-developer/vscode-xml/issues/184))
+According the error, you can use `Quick Fix` (code action) to help you to fix XML:
+
+![XML Syntax Error Code Action](images/validation/XMLSyntaxErrorCodeAction.gif)
+
+## Validation with a given grammar
+
+You can `validate your XML with a grammar` (XSD, DTD). To do that you must associate your XML with a grammar. Once you did that, you will benefit with:
+
+ * XML `validation` based on the grammar.
+ * XML `completion` based on the grammar.
+ * XML `hover` based on the grammar to show documentation.
+
+## Validation with XSD grammar
+
+In the following sections we would like to validate the XML `foo.xml` file:
+ 
+```xml
+<foo>
+  <bar />
+</foo>
+```
+
+with the XSD `foo.xsd` file (in the same folder than foo.xml) :
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="foo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="bar" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+to benefit with validation, completion, hover based on XSD:
+
+![XML Grammar Error](images/validation/XMLGrammarError.png)
+
+To associate your XML with a XSD grammar you can use several strategies:
+
+ * [xsi:noNamespaceSchemaLocation](#xsinonamespaceschemalocation)
+ * [xsi:schemaLocation](#xsischemalocation)
+ * [xml-model with XSD](#xml-model-with-XSD) processing instruction
+ * [XML catalog with XSD](#XML-catalog-with-XSD)
+ * [XML file association](#XML-file-association)
+
+If you have a XML without XSD, you can generate it with `Quick Fix` (code action):
+
+![Generate XSD](images/validation/GenerateXSD.gif)
+
+The Quick Fix will generate the XSD file and the chosen strategy to bind your XSD.
+
+### xsi:noNamespaceSchemaLocation
+
+To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use `xsi:noNamespaceSchemaLocation` strategy like this:
+
+```xml
+<foo
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="foo.xsd">
+  <bar />
+</foo>
+```
+
+### xsi:schemaLocation
+
+The `xsi:schemaLocation` is used when the XSD file defines a `targetNamespace="http://foo"` in XSD
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="http://foo">
+  <xs:element name="foo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="bar" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+After that you can bind the XSD like this:
+
+```xml
+<foo
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="htp://foo foo.xsd">
+  <bar />
+</foo>
+```
+
+### xml-model with XSD
+
+To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use [xml-model](https://www.w3.org/TR/xml-model/) processing instruction strategy like this:
+
+```xml
+<?xml-model href="foo.xsd" ?>
+<foo>
+  <bar />
+</foo>
+```
+ 
+### XML catalog with XSD
+
+TODO...
+
+### XML file association
+
+To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use XML file association strategy by adding in your vscode `settings.json`:
+
+```json
+"xml.fileAssociations": [
+   {
+       "pattern": "foo.xml",
+       "systemId": "foo.xsd"
+   }
+]
+```
+
+Please note that you can use wildcard in the pattern (ex: `foo*.xml`):
+
+```json
+"xml.fileAssociations": [
+   {
+       "pattern": "foo*.xml",
+       "systemId": "foo.xsd"
+   }
+]
+```
+
+In this case all XML files which will start with foo and ends with .xml will be associated with the xsd (foo1.xml, foo2.xml, etc)
+
+## Validation with DTD grammar
+
+To associate your XML with a DTD grammar you can use several strategies:
+
+ * [DOCTYPE](#DOCTYPE)
+ * [xml-model with DTD](#xml-model-with-DTD) processing instruction
+ * [XML catalog with DTD](#XML-catalog-with-DTD)
+ * XML file association is not supported for the moment for DTD, see [issue 184](https://github.com/redhat-developer/vscode-xml/issues/184))
+
+In the following sections we would like to validate the XML `foo.xml` file:
+ 
+```xml
+<foo>
+  <bar />
+</foo>
+```
+
+with the DTD `foo.dtd` file:
+
+```xml
+<!ELEMENT foo (bar)>
+<!ELEMENT bar EMPTY>
+```
+
+Please note, This DTD file can be generated with the same Quick Fix which generates the XSD.
+
+### DOCTYPE
+
+To bind XML file `foo.xml` with the DTD file `foo.dtd`, you can use `DOCTYPE` strategy like this:
+
+```xml
+<!DOCTYPE foo SYSTEM "foo.dtd">
+<foo>
+  <bar /> 
+</foo>
+```
+
+### xml-model with DTD
+
+To bind XML file `foo.xml` with the DTD file `foo.dtd`, you can use [xml-model](https://www.w3.org/TR/xml-model/) processing instruction strategy like this:
+
+```xml
+<?xml-model href="foo.dtd" ?>
+<foo>
+  <bar />
+</foo>
+```
+
+### XML catalog with DTD
+
+TODO...
