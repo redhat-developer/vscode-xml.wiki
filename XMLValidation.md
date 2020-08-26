@@ -21,7 +21,7 @@ You can `validate your XML with a grammar` (XSD, DTD). In order to do so, you mu
 ## Validation with XSD grammar
 
 In the following sections, we would like to validate the XML `foo.xml` file:
- 
+
 ```xml
 <foo>
   <bar />
@@ -59,7 +59,7 @@ If you have an XML without an XSD, you can generate the XSD with a `Quick Fix` (
 
 ![Generate XSD](images/validation/GenerateXSD.gif)
 
-The Quick Fix will generate the XSD file and bind it to the XML using the chosen strategy.
+The Quick Fix will generate the XSD file and associate the XML with the XSD using the chosen strategy.
 
 ### xsi:noNamespaceSchemaLocation
 
@@ -112,7 +112,7 @@ To bind the XML file `foo.xml` to the XSD file `foo.xsd`, you can use [xml-model
   <bar />
 </foo>
 ```
- 
+
 ### XML catalog with XSD
 
 TODO...
@@ -150,10 +150,10 @@ To associate your XML with a DTD grammar you can use several strategies:
  * [DOCTYPE](#DOCTYPE)
  * [xml-model with DTD](#xml-model-with-DTD) processing instruction
  * [XML catalog with DTD](#XML-catalog-with-DTD)
- * XML file association is not supported for the moment for DTD, see [issue 184](https://github.com/redhat-developer/vscode-xml/issues/184))
+ * XML file association is not supported for DTD at the moment. Please see [issue 184](https://github.com/redhat-developer/vscode-xml/issues/184))
 
 In the following sections we would like to validate the XML `foo.xml` file:
- 
+
 ```xml
 <foo>
   <bar />
@@ -167,16 +167,16 @@ with the DTD `foo.dtd` file:
 <!ELEMENT bar EMPTY>
 ```
 
-Please note, This DTD file can be generated with the same Quick Fix which generates the XSD.
+Please note: this DTD file can be generated with the same Quick Fix which generates the XSD.
 
 ### DOCTYPE
 
-To bind XML file `foo.xml` with the DTD file `foo.dtd`, you can use `DOCTYPE` strategy like this:
+To bind the XML file `foo.xml` with the DTD file `foo.dtd`, you can use the `DOCTYPE` strategy like this:
 
 ```xml
 <!DOCTYPE foo SYSTEM "foo.dtd">
 <foo>
-  <bar /> 
+  <bar />
 </foo>
 ```
 
