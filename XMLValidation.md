@@ -1,6 +1,6 @@
 # XML validation
 
-## XML syntax error
+## XML Syntax Errors
 
 [vscode-xml](https://github.com/redhat-developer/vscode-xml) provides the capability to `report XML syntax errors` when the XML is not valid:
 
