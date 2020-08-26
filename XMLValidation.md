@@ -20,7 +20,7 @@ You can `validate your XML with a grammar` (XSD, DTD). In order to do so, you mu
 
 ## Validation with XSD grammar
 
-In the following sections we would like to validate the XML `foo.xml` file:
+In the following sections, we would like to validate the XML `foo.xml` file:
  
 ```xml
 <foo>
@@ -43,7 +43,7 @@ with the XSD `foo.xsd` file (in the same folder as foo.xml) :
 </xs:schema>
 ```
 
-to benefit frm validation, completion, hover based on the XSD:
+in order to benefit from validation, completion, hover based on the XSD:
 
 ![XML Grammar Error](images/validation/XMLGrammarError.png)
 
