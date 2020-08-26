@@ -43,7 +43,7 @@ with the XSD `foo.xsd` file (in the same folder as foo.xml) :
 </xs:schema>
 ```
 
-in order to benefit from validation, completion, hover based on the XSD:
+in order to benefit from validation, completion, and hover based on the XSD:
 
 ![XML Grammar Error](images/validation/XMLGrammarError.png)
 
