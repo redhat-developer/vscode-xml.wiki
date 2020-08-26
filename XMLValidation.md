@@ -104,7 +104,7 @@ You can bind the XSD like this:
 
 ### xml-model with XSD
 
-To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use [xml-model](https://www.w3.org/TR/xml-model/) processing instruction strategy like this:
+To bind the XML file `foo.xml` to the XSD file `foo.xsd`, you can use [xml-model](https://www.w3.org/TR/xml-model/) processing instruction strategy like this:
 
 ```xml
 <?xml-model href="foo.xsd" ?>
@@ -119,7 +119,7 @@ TODO...
 
 ### XML file association
 
-To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use XML file association strategy by adding in your vscode `settings.json`:
+You can use the XML file association strategy to bind the XML file `foo.xml` with the XSD file `foo.xsd` by adding the following into your vscode `settings.json`:
 
 ```json
 "xml.fileAssociations": [
@@ -130,7 +130,7 @@ To bind XML file `foo.xml` with the XSD file `foo.xsd`, you can use XML file ass
 ]
 ```
 
-Please note that you can use wildcard in the pattern (ex: `foo*.xml`):
+Please note that you can use wildcards in the pattern (ex: `foo*.xml`):
 
 ```json
 "xml.fileAssociations": [
@@ -141,7 +141,7 @@ Please note that you can use wildcard in the pattern (ex: `foo*.xml`):
 ]
 ```
 
-In this case all XML files which will start with foo and ends with .xml will be associated with the xsd (foo1.xml, foo2.xml, etc)
+In this case, all XML files that start with foo and end with .xml will be associated with the XSD (foo1.xml, foo2.xml, etc)
 
 ## Validation with DTD grammar
 
