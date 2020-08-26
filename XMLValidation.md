@@ -12,7 +12,7 @@ For many of the errors, you can use a `Quick Fix` (code action) to help you fix 
 
 ## Validation with a given grammar
 
-You can `validate your XML with a grammar` (XSD, DTD). To do that you must associate your XML with a grammar. Once you did that, you will benefit with:
+You can `validate your XML with a grammar` (XSD, DTD). In order to do so, you must associate your XML document with a grammar. Once you have done this, you will benefit from:
 
  * XML `validation` based on the grammar.
  * XML `completion` based on the grammar.
