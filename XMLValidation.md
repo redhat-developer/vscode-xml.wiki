@@ -6,7 +6,7 @@
 
 ![XML Syntax Error](images/validation/XMLSyntaxError.png)
 
-According the error, you can use `Quick Fix` (code action) to help you to fix XML:
+For many of the errors, you can use a `Quick Fix` (code action) to help you fix the XML:
 
 ![XML Syntax Error Code Action](images/validation/XMLSyntaxErrorCodeAction.gif)
 
