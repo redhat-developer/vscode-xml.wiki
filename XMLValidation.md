@@ -28,7 +28,7 @@ In the following sections we would like to validate the XML `foo.xml` file:
 </foo>
 ```
 
-with the XSD `foo.xsd` file (in the same folder than foo.xml) :
+with the XSD `foo.xsd` file (in the same folder as foo.xml) :
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
