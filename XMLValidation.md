@@ -16,7 +16,7 @@ You can `validate your XML with a grammar` (XSD, DTD). In order to do so, you mu
 
  * XML `validation` based on the grammar.
  * XML `completion` based on the grammar.
- * XML `hover` based on the grammar to show documentation.
+ * XML `hover` based on the grammar in order to show the documentation.
 
 ## Validation with XSD grammar
 
