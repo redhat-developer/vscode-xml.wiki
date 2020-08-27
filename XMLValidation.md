@@ -165,6 +165,12 @@ You must register your `catalog.xml` in the vscode `settings.json` like this:
 ]
 ```
 
+You can also register the catalog using its absolute path:
+
+| Windows                            | MacOS                        | Linux                       |
+| ---------------------------------- | ---------------------------- | --------------------------- |
+| `C:\\Users\\path\\to\\catalog.xml` | `/Users/path/to/catalog.xml` | `/home/path/to/catalog.xml` |
+
 Please note that you can declare your catalog path with `file:///` if you need it.
 
 ### XML file association
@@ -282,3 +288,9 @@ and in vscode `settings.json` you must register your `catalog.xml` like this:
    "catalog.xml"
 ]
 ```
+
+You can also register the catalog using its absolute path:
+
+| Windows                            | MacOS                        | Linux                       |
+| ---------------------------------- | ---------------------------- | --------------------------- |
+| `C:\\Users\\path\\to\\catalog.xml` | `/Users/path/to/catalog.xml` | `/home/path/to/catalog.xml` |
