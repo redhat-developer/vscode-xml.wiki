@@ -81,6 +81,7 @@ The `xsi:schemaLocation` strategy is used when the XSD file defines a `targetNam
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    elementFormDefault="qualified"
     targetNamespace="http://foo">
   <xs:element name="foo">
     <xs:complexType>
@@ -115,7 +116,56 @@ To bind the XML file `foo.xml` to the XSD file `foo.xsd`, you can use [xml-model
 
 ### XML catalog with XSD
 
-TODO...
+XML catalog can be helpfull when you wish to use namespace and don't set the real path of the XSD file. 
+
+In other words you want to write this XML file:
+
+
+```xml
+<foo xmlns="http://foo" >
+  <bar /> 
+</foo>
+```
+
+and validate it with the `foo.xsd` XSD file:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    elementFormDefault="qualified"
+    targetNamespace="http://foo">
+  <xs:element name="foo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="bar" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
+```
+
+To do that, you can write a XML catalog in the `catalog.xml` file like this:
+
+```xml
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+
+  <uri
+      name="http://foo"
+      uri="./foo.xsd" />
+
+</catalog>
+```
+
+and in vscode `settings.json` you must register your `catalog.xml` like this:
+
+```json
+"xml.catalogs": [   
+   "catalog.xml"
+]
+```
+
+Please note that you can declare your catalog path with `file:///` if you need it.
 
 ### XML file association
 
@@ -193,4 +243,42 @@ To bind XML file `foo.xml` with the DTD file `foo.dtd`, you can use [xml-model](
 
 ### XML catalog with DTD
 
-TODO...
+XML catalog can be helpfull with DTD when you wish to use a PUBLIC and don't set the real path of the DTD file (SYSTEM).
+
+In other words you want to write this XML file:
+
+```xml
+<!DOCTYPE foo PUBLIC "-//FOO" "XXXXXXXXXXXXXXX.dtd">
+<foo>
+  <bar />  
+</foo>
+```
+
+and validate it with this the `foo.dtd` DTD file:
+
+```xml
+<!ELEMENT foo (bar)>
+<!ELEMENT bar EMPTY>
+```
+
+The declared `XXXXXXXXXXXXXXX.dtd` in the DOCTYPE is a file which doesn't exist, the `foo.dtd` will be retrieve with the PUBLIC `-//FOO`.
+
+To do that, you can write a XML catalog in the `catalog.xml` file like this:
+
+```xml
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+
+  <public
+      publicId="-//FOO"
+      uri="./foo.dtd" />
+
+</catalog>
+```
+
+and in vscode `settings.json` you must register your `catalog.xml` like this:
+
+```json
+"xml.catalogs": [   
+   "catalog.xml"
+]
+```
