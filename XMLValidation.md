@@ -116,14 +116,14 @@ To bind the XML file `foo.xml` to the XSD file `foo.xsd`, you can use [xml-model
 
 ### XML catalog with XSD
 
-XML catalog can be helpfull when you wish to use namespace and don't set the real path of the XSD file. 
+Using an XML catalog can be helpful when you wish to use elements from a namespace but  don't want to set the real path of the XSD file for each XML document.
 
 In other words you want to write this XML file:
 
 
 ```xml
 <foo xmlns="http://foo" >
-  <bar /> 
+  <bar />
 </foo>
 ```
 
@@ -145,7 +145,7 @@ and validate it with the `foo.xsd` XSD file:
 </xs:schema>
 ```
 
-To do that, you can write a XML catalog in the `catalog.xml` file like this:
+To do this, you need to write an XML catalog, and an entry for the XSD. In this example, we'll name the catalog `catalog.xml`. The catalog looks like this:
 
 ```xml
 <catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
@@ -157,10 +157,10 @@ To do that, you can write a XML catalog in the `catalog.xml` file like this:
 </catalog>
 ```
 
-and in vscode `settings.json` you must register your `catalog.xml` like this:
+You must register your `catalog.xml` in the vscode `settings.json` like this:
 
 ```json
-"xml.catalogs": [   
+"xml.catalogs": [
    "catalog.xml"
 ]
 ```
@@ -243,27 +243,27 @@ To bind XML file `foo.xml` with the DTD file `foo.dtd`, you can use [xml-model](
 
 ### XML catalog with DTD
 
-XML catalog can be helpfull with DTD when you wish to use a PUBLIC and don't set the real path of the DTD file (SYSTEM).
+Using an XML catalog can be helpful when you wish to associate to a DTD using a PUBLIC declaration, but don't want to set the real path of the DTD file (SYSTEM).
 
 In other words you want to write this XML file:
 
 ```xml
 <!DOCTYPE foo PUBLIC "-//FOO" "XXXXXXXXXXXXXXX.dtd">
 <foo>
-  <bar />  
+  <bar />
 </foo>
 ```
 
-and validate it with this the `foo.dtd` DTD file:
+and validate it with this `foo.dtd` DTD file:
 
 ```xml
 <!ELEMENT foo (bar)>
 <!ELEMENT bar EMPTY>
 ```
 
-The declared `XXXXXXXXXXXXXXX.dtd` in the DOCTYPE is a file which doesn't exist, the `foo.dtd` will be retrieve with the PUBLIC `-//FOO`.
+The declared `XXXXXXXXXXXXXXX.dtd` in the DOCTYPE is a file which doesn't exist. The `foo.dtd` will be retrieved using the PUBLIC `-//FOO`.
 
-To do that, you can write a XML catalog in the `catalog.xml` file like this:
+To do this, you need to write an XML catalog, and an entry for the DTD. In this example, we'll name the catalog `catalog.xml`. The catalog looks like this:
 
 ```xml
 <catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
@@ -278,7 +278,7 @@ To do that, you can write a XML catalog in the `catalog.xml` file like this:
 and in vscode `settings.json` you must register your `catalog.xml` like this:
 
 ```json
-"xml.catalogs": [   
+"xml.catalogs": [
    "catalog.xml"
 ]
 ```
