@@ -4,7 +4,7 @@
 
   Set to `false` to disable XML formatting. Defaults to `true`. 
 ***
-
+enforceQuoteStyle
 ### xml.format.emptyElements
 
 Expand/collapse empty elements. Available values are `ignore`, `collapse` and `expand`. Defaults to `ignore`.
