@@ -30,9 +30,12 @@ Set to `expand` to expand empty elements during formatting.
    <example attr="value" ></example>
   ```
 ***
+
 ### xml.format.preserveAttributeLineBreaks
 
 TODO
+
+***
 
 ### xml.format.splitAttributes :  
 
@@ -94,9 +97,16 @@ TODO
   becomes...
   ```xml
   <!-- This is my comment -->
-  ```
- 
+  ``` 
+
 ***
+
+### xml.format.joinContentLines
+
+TODO
+
+***
+
 ### xml.format.spaceBeforeEmptyCloseTag : 
 
   Set to `true` to insert a space before the end of self closing tags.  Defaults to `true`
