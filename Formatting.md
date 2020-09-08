@@ -30,6 +30,9 @@ Set to `expand` to expand empty elements during formatting.
    <example attr="value" ></example>
   ```
 ***
+### xml.format.preserveAttributeLineBreaks
+
+TODO
 
 ### xml.format.splitAttributes :  
 
