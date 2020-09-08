@@ -37,6 +37,12 @@ TODO
 
 ***
 
+### xml.format.preservedNewlines
+
+TODO
+
+***
+
 ### xml.format.splitAttributes :  
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
