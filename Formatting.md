@@ -161,3 +161,11 @@ TODO
   ```xml
   <a><a/>
   ```
+
+***
+### xml.format.xsiSchemaLocationSplit
+
+TODO
+
+***
+
