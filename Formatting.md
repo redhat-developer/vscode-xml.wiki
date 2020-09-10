@@ -148,7 +148,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
 ### xml.format.splitAttributes :
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
-  Overrides the behaviour of `xml.format.preserveAttributeLineBreaks`
+  Overrides the behaviour of [xml.format.preserveAttributeLineBreaks](https://github.com/redhat-developer/vscode-xml/wiki/Formatting#xmlformatpreserveattributelinebreaks)
 
   ```xml
   <project a="1" b="2" c="3"></project>
