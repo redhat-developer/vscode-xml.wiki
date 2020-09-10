@@ -3,11 +3,32 @@
 ### xml.format.enabled :
 
   Set to `false` to disable XML formatting. Defaults to `true`.
+
 ***
 
 ### xml.format.enforceQuoteStyle:
 
-TODO
+Enforce `preferred` quote style (set by `xml.preferences.quoteStyle`) or `ignore` quote style when formatting.
+
+For instance, when set to `preferred` with `xml.preferences.quoteStyle` set to `single`, the following document:
+
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+  <root>
+    <child attribute='value' otherAttribute="otherValue"></child>
+  </root>
+  ```
+
+will be formatted to:
+
+  ```xml
+  <?xml version='1.0' encoding='UTF-8'?>
+  <root>
+    <child attribute='value' otherAttribute='otherValue'></child>
+  </root>
+  ```
+
+No changes to quotes will occur during formatting if `xml.preferences.quoteStyle` is set to `ignore`.
 
 ***
 
