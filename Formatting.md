@@ -1,11 +1,11 @@
 ## Formatting
 
-### xml.format.enabled : 
+### xml.format.enabled :
 
-  Set to `false` to disable XML formatting. Defaults to `true`. 
+  Set to `false` to disable XML formatting. Defaults to `true`.
 ***
 
-### xml.format.enforceQuoteStyle: 
+### xml.format.enforceQuoteStyle:
 
 TODO
 
@@ -45,11 +45,63 @@ TODO
 
 ### xml.format.preservedNewlines
 
-TODO
+The number of blank lines to leave between tags during formatting.
 
-***
+The default is 2. This means that if more than two consecutive empty lines are left in a document, then the number of blank lines will become 2.
 
-### xml.format.splitAttributes :  
+  For example, this document:
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+
+
+
+  <root>
+
+
+
+    <child></child>
+
+
+
+  </root>
+  ```
+
+  Will be replaced with:
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+
+
+  <root>
+
+
+    <child></child>
+
+
+  </root>
+  ```
+
+If this value is set to 0, then all blank lines will be removed during formatting.
+
+  For example, this document:
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+
+  <root>
+
+    <child></child>
+
+  </root>
+  ```
+
+  Will be replaced with:
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+  <root>
+    <child></child>
+  </root>
+  ```
+
+### xml.format.splitAttributes :
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
 
@@ -58,15 +110,15 @@ TODO
   ```
   becomes...
   ```xml
-  <project 
-      a="1" 
-      b="2" 
+  <project
+      a="1"
+      b="2"
       c="3"></project>
   ```
 
 ***
 
-### xml.format.joinCDATALines :  
+### xml.format.joinCDATALines :
 
   Set to `true` to join lines in CDATA content during formatting. Defaults to `false`.
   ```xml
@@ -82,7 +134,7 @@ TODO
   ```
 ***
 
-### xml.format.preserveEmptyContent : 
+### xml.format.preserveEmptyContent :
 
   Set to `true` to preserve empty whitespace content.
   ```xml
@@ -96,7 +148,7 @@ TODO
   <a> </a>
   ```
 ***
-### xml.format.joinCommentLines : 
+### xml.format.joinCommentLines :
 
   Set to `true` to join lines in comments during formatting. Defaults to `false`.
   ```xml
@@ -109,7 +161,7 @@ TODO
   becomes...
   ```xml
   <!-- This is my comment -->
-  ``` 
+  ```
 
 ***
 
@@ -119,7 +171,7 @@ TODO
 
 ***
 
-### xml.format.spaceBeforeEmptyCloseTag : 
+### xml.format.spaceBeforeEmptyCloseTag :
 
   Set to `true` to insert a space before the end of self closing tags.  Defaults to `true`
   ```xml
@@ -132,7 +184,7 @@ TODO
 
 ***
 
-### files.insertFinalNewline : 
+### files.insertFinalNewline :
 
   Set to `true` to insert a final newline at the end of the document.  Defaults to `false`
   ```xml
@@ -147,7 +199,7 @@ TODO
 
 ***
 
-### files.trimFinalNewlines : 
+### files.trimFinalNewlines :
 
   Set to `true` to trim final newlines at the end of the document.  Defaults to `false`
   ```xml
