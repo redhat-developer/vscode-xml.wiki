@@ -28,7 +28,7 @@ will be formatted to:
   </root>
   ```
 
-No changes to quotes will occur during formatting if `xml.preferences.quoteStyle` is set to `ignore`.
+No changes to quotes will occur during formatting if `xml.format.enforceQuoteStyle` is set to `ignore`.
 
 ***
 
