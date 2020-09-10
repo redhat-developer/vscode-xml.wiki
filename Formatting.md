@@ -101,6 +101,8 @@ If this value is set to 0, then all blank lines will be removed during formattin
   </root>
   ```
 
+***
+
 ### xml.format.splitAttributes :
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
