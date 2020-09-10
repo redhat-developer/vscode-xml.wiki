@@ -148,6 +148,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
 ### xml.format.splitAttributes :
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
+  Overrides the behaviour of `xml.format.preserveAttributeLineBreaks`
 
   ```xml
   <project a="1" b="2" c="3"></project>
