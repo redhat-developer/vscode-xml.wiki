@@ -35,7 +35,7 @@ No changes to quotes will occur during formatting if `xml.format.enforceQuoteSty
 ### xml.format.emptyElements
 
 Expand/collapse empty elements. Available values are `ignore`, `collapse` and `expand`. Defaults to `ignore`.
-An empty elements is an elements which is empty or which contains only white spaces.
+An empty element is an element which is empty or which contains only white spaces.
 
 Set to `collapse` to collapse empty elements during formatting.
 
