@@ -60,7 +60,28 @@ Set to `expand` to expand empty elements during formatting.
 
 ### xml.format.preserveAttributeLineBreaks
 
-TODO
+Preserve line breaks that appear before and after attributes. This setting is overridden if `xml.format.splitAttributes` is set to `true`. Default is `false`.
+
+If set to `true`, formatting does not change the following document:
+
+  ```xml
+  <?xml version='1.0' encoding='UTF-8'?>
+  <root>
+    <child
+      attr1='value1'
+      attr2='value2'
+      attr3='value3'></child>
+  </root>
+  ```
+
+If set to `false`, the document above becomes:
+
+  ```xml
+  <?xml version='1.0' encoding='UTF-8'?>
+  <root>
+    <child attr1='value1' attr2='value2' attr3='value3'></child>
+  </root>
+  ```
 
 ***
 
