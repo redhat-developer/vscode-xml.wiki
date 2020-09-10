@@ -211,7 +211,28 @@ If this value is set to 0, then all blank lines will be removed during formattin
 
 ### xml.format.joinContentLines
 
-TODO
+Normalize the whitespace of content inside an element. Newlines and excess whitespace are removed. Default is `false`.
+
+For example, the following document doesn't change if it is set to `false`:
+
+  ```xml
+  <?xml version='1.0' encoding='UTF-8'?>
+  <root>
+    Interesting text      content
+
+
+
+    values     and     1234 numbers
+
+  </root>
+  ```
+
+If it is set to `true`, the above document becomes:
+
+  ```xml
+  <?xml version='1.0' encoding='UTF-8'?>
+  <root>Interesting text content values and 1234 numbers</root>
+  ```
 
 ***
 
