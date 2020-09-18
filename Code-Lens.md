@@ -1,6 +1,8 @@
 
 ## Code Lens
 
+### DTD features
+
 Code lens is provided in `.dtd` files to show where elements defined in the DTD are referenced.
 For instance, in the following code:
 
@@ -19,6 +21,8 @@ element `letter`.
 Here is a demonstration of the above Code Lens:
 
 `TODO`
+
+### XSD Features
 
 Code lens is also provided in `.xsd` files. It shows where top level types
 and elements are referenced. For instance, in the following code:
