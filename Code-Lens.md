@@ -49,4 +49,8 @@ that points to where it is referenced when defining the `root-element` element.
 
 Here is a demonstration of the above Code Lens:
 
-![The code lens provides the number or references and links to references for an `xs:simpleType`](./images/code-lens/XSDTypeCodeLens.gif)
+![The code lens provides the number of references and links to references for an `xs:simpleType`.](./images/code-lens/XSDTypeCodeLens.gif)
+
+Here is a demonstration of the code lens for `xs:element`:
+
+![An element root is declared that contains an element boot. Above the declaration of boot, there is a code lens that links to the reference in root.](./images/code-lens/XSDElementCodeLens.gif)
