@@ -49,4 +49,4 @@ that points to where it is referenced when defining the `root-element` element.
 
 Here is a demonstration of the above Code Lens:
 
-`TODO`
+![The code lens provides the number or references and links to references for an `xs:simpleType`](./images/code-lens/XSDTypeCodeLens.gif)
