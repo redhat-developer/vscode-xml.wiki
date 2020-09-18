@@ -6,7 +6,7 @@
 Code lens is provided in `.dtd` files to show where elements defined in the DTD are referenced.
 For instance, in the following code:
 
-```dtd
+```xml
 <!ELEMENT letter (to, from, title, body)>
 <!ELEMENT to (#PCDATA)>
 <!ELEMENT from (#PCDATA)>
@@ -20,7 +20,7 @@ element `letter`.
 
 Here is a demonstration of the above Code Lens:
 
-`TODO`
+![A letter DTD element is declared, which consists of to, from title, and body elements. The definitions for these sub elements have a code lens above, which allows ofr navigating to the letter element declaration.](./images/code-lens/DTDElementCodeLens.gif)
 
 ### XSD Features
 
