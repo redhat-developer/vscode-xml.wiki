@@ -297,12 +297,26 @@ You can also register the catalog using its absolute path:
 
 
 
+# Other Validation Settings
+
 ## Disallow Doc Type Declarations
 
-If set to true, all Doc Type Declarations (DTD) will be marked as errors. The DOCTYPE is marked as an error regardless if the doctype is an internally declared or a reference to an external DTD. Standalone .dtd files are not marked as an error.
+If `xml.validation.disallowDocTypeDeclaration` is set to `true` (default is `false`), all Doc Type Declarations (DTD) will be marked as errors. The DOCTYPE is marked as an error regardless if the doctype is an internally declared or a reference to an external DTD. Standalone .dtd files are not marked as an error.
 
 Here are some examples of files with `xml.validation.disallowDocTypeDeclaration` set to true:
 
 ![A DOCTYPE declared inline is marked as an error](./images/disallow-doctype/DoctypeError1.png)
 
 ![A reference to an external DOCTYPE is marked as an error](./images/disallow-doctype/DoctypeError2.png)
+
+## Resolve External Entities
+
+**TODO:**
+
+<!--If `xml.validation.resolveExternalEntities` is set to `true` (default is `false`), then external entities are resolved for hover and completion. The default is `false` due to [this well-known exploit with DTD external entities](https://en.wikipedia.org/wiki/XML_external_entity_attack)
+
+External entities are entities declared like this:
+
+```dtd
+<!ENTITY entity-name SYSTEM "http://example.org/dtd-with-entity-declarations.dtd">
+```-->
