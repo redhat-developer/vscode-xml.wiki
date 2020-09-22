@@ -294,3 +294,15 @@ You can also register the catalog using its absolute path:
 | Windows                            | MacOS                        | Linux                       |
 | ---------------------------------- | ---------------------------- | --------------------------- |
 | `C:\\Users\\path\\to\\catalog.xml` | `/Users/path/to/catalog.xml` | `/home/path/to/catalog.xml` |
+
+
+
+## Disallow Doc Type Declarations
+
+If set to true, all Doc Type Declarations (DTD) will be marked as errors. The DOCTYPE is marked as an error regardless if the doctype is an internally declared or a reference to an external DTD. Standalone .dtd files are not marked as an error.
+
+Here are some examples of files with `xml.validation.disallowDocTypeDeclaration` set to true:
+
+![A DOCTYPE declared inline is marked as an error](./images/disallow-doctype/DoctypeError1.png)
+
+![A reference to an external DOCTYPE is marked as an error](./images/disallow-doctype/DoctypeError2.png)
