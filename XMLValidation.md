@@ -301,7 +301,7 @@ You can also register the catalog using its absolute path:
 
 ## Disallow Doc Type Declarations
 
-If `xml.validation.disallowDocTypeDeclaration` is set to `true` (default is `false`), all Doc Type Declarations (DTD) will be marked as errors. The DOCTYPE is marked as an error regardless if the doctype is an internally declared or a reference to an external DTD. Standalone .dtd files are not marked as an error.
+If `xml.validation.disallowDocTypeDeclaration` is set to `true` (default is `false`), all Doc Type Declarations (DTD) will be marked as errors. The DOCTYPE is marked as an error regardless if the doctype is an internally declared or a reference to an external DTD. Standalone `.dtd` files are not marked as an error.
 
 Here are some examples of files with `xml.validation.disallowDocTypeDeclaration` set to true:
 
@@ -311,12 +311,8 @@ Here are some examples of files with `xml.validation.disallowDocTypeDeclaration`
 
 ## Resolve External Entities
 
-**TODO:**
+If `xml.validation.resolveExternalEntities` is set to `true` (default is `false`), then the value of [external entities](https://www.w3schools.com/xml/xml_dtd_entities.asp) are resolved for validation. This means that the file referenced in the external entity declaration will be downloaded. The default is `false` due to [the xml external entity attack](https://en.wikipedia.org/wiki/XML_external_entity_attack).
 
-<!--If `xml.validation.resolveExternalEntities` is set to `true` (default is `false`), then external entities are resolved for hover and completion. The default is `false` due to [this well-known exploit with DTD external entities](https://en.wikipedia.org/wiki/XML_external_entity_attack)
+Demonstration of the different behaviour:
 
-External entities are entities declared like this:
-
-```dtd
-<!ENTITY entity-name SYSTEM "http://example.org/dtd-with-entity-declarations.dtd">
-```-->
+![When using the default settings, an external entity that has an XML element as its content will not produce a validation error when nested in an element that expects character content. If `xml.validation.resolveExternalEntities` is enabled, then an error will be produced](./images/validation/ExternalEntityResolvingDemonstration.gif)
