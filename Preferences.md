@@ -18,7 +18,7 @@
   ]
   ```
 
-  Please see [XMLValidation#xml-file-association](XMLValidation#xml-file-association) for more information.
+  Please see [XSD file associations](XMLValidation#xml-file-association-with-xsd) and [DTD file associations](XMLValidation#xml-file-association-with-dtd) for more information.
 
 ##  Server VM Arguments
 

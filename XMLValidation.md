@@ -173,7 +173,7 @@ You can also register the catalog using its absolute path:
 
 Please note that you can declare your catalog path with `file:///` if you need it.
 
-### XML file association
+### XML file association with XSD
 
 You can use the XML file association strategy to bind the XML file `foo.xml` with the XSD file `foo.xsd` by adding the following into your vscode `settings.json`:
 
@@ -294,6 +294,33 @@ You can also register the catalog using its absolute path:
 | Windows                            | MacOS                        | Linux                       |
 | ---------------------------------- | ---------------------------- | --------------------------- |
 | `C:\\Users\\path\\to\\catalog.xml` | `/Users/path/to/catalog.xml` | `/home/path/to/catalog.xml` |
+
+
+### XML file association with DTD
+
+You can use the XML file association strategy to bind the XML file `foo.xml` with the DTD file `foo.dtd` by adding the following into your vscode `settings.json`:
+
+```json
+"xml.fileAssociations": [
+  {
+      "pattern": "foo.xml",
+      "systemId": "foo.dtd"
+  }
+]
+```
+
+Please note that you can use wildcards in the pattern (ex: `foo*.xml`):
+
+```json
+"xml.fileAssociations": [
+  {
+      "pattern": "foo*.xml",
+      "systemId": "foo.dtd"
+  }
+]
+```
+
+In this case, all XML files that start with foo and end with .xml will be associated with the DTD (foo1.xml, foo2.xml, etc)
 
 
 
