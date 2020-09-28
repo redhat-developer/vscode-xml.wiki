@@ -4,11 +4,11 @@
 
 [vscode-xml](https://github.com/redhat-developer/vscode-xml) provides the capability to `report XML syntax errors` when the XML is not valid:
 
-![XML Syntax Error](images/validation/XMLSyntaxError.png)
+![XML Syntax Error](images/Validation/XMLSyntaxError.png)
 
 For many of the errors, you can use a `Quick Fix` (code action) to help you fix the XML:
 
-![XML Syntax Error Code Action](images/validation/XMLSyntaxErrorCodeAction.gif)
+![XML Syntax Error Code Action](images/Validation/XMLSyntaxErrorCodeAction.gif)
 
 ## Validation with a given grammar
 
@@ -45,7 +45,7 @@ with the XSD `foo.xsd` file (in the same folder as foo.xml) :
 
 in order to benefit from validation, completion, and hover based on the XSD:
 
-![XML Grammar Error](images/validation/XMLGrammarError.png)
+![XML Grammar Error](images/Validation/XMLGrammarError.png)
 
 To associate your XML document with an XSD grammar, you can use several strategies:
 
@@ -57,7 +57,7 @@ To associate your XML document with an XSD grammar, you can use several strategi
 
 If you have an XML without an XSD, you can generate the XSD with a `Quick Fix` (code action):
 
-![Generate XSD](images/validation/GenerateXSD.gif)
+![Generate XSD](images/Validation/GenerateXSD.gif)
 
 The Quick Fix will generate the XSD file and associate the XML with the XSD using the chosen strategy.
 
@@ -342,4 +342,4 @@ If `xml.validation.resolveExternalEntities` is set to `true` (default is `false`
 
 Demonstration of the different behaviour:
 
-![When using the default settings, an external entity that has an XML element as its content will not produce a validation error when nested in an element that expects character content. If `xml.validation.resolveExternalEntities` is enabled, then an error will be produced](./images/validation/ExternalEntityResolvingDemonstration.gif)
+![When using the default settings, an external entity that has an XML element as its content will not produce a validation error when nested in an element that expects character content. If `xml.validation.resolveExternalEntities` is enabled, then an error will be produced](./images/Validation/ExternalEntityResolvingDemonstration.gif)
