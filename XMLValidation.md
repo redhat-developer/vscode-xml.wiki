@@ -53,7 +53,7 @@ To associate your XML document with an XSD grammar, you can use several strategi
  * [xsi:schemaLocation](#xsischemalocation)
  * [xml-model with XSD](#xml-model-with-XSD) processing instruction
  * [XML catalog with XSD](#XML-catalog-with-XSD)
- * [XML file association](#XML-file-association)
+ * [XML file association](#XML-file-association-with-xsd)
 
 If you have an XML without an XSD, you can generate the XSD with a `Quick Fix` (code action):
 
