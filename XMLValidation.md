@@ -206,7 +206,7 @@ To associate your XML with a DTD grammar you can use several strategies:
  * [DOCTYPE](#DOCTYPE)
  * [xml-model with DTD](#xml-model-with-DTD) processing instruction
  * [XML catalog with DTD](#XML-catalog-with-DTD)
- * XML file association is not supported for DTD at the moment. Please see [issue 184](https://github.com/redhat-developer/vscode-xml/issues/184))
+ * [XML file association with DTD](#xml-file-association-with-DTD)
 
 In the following sections we would like to validate the XML `foo.xml` file:
 
