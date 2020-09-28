@@ -13,6 +13,36 @@
   * The path should end at the parent folder that contains the bin folder. As an example, use `/usr/lib/jvm/java-1.8.0` if the bin folder exists at `/usr/lib/jvm/java-1.8.0/bin`.
   * If the path is not set, the extension will attempt to find the path to the JDK or JRE.
 
+##  Server VM Arguments
+
+  Can be accessed through `xml.server.vmargs`.
+
+  Setting up proxy:
+
+  A proxy can be defined in the following way if there is a system proxy:
+
+  ```
+  -Djava.net.useSystemProxies=true -Dhttp.proxyUser=<user> -Dhttp.proxyPassword=<password>
+  ```
+
+   or if there is not a system proxy:
+
+  ```
+  -Dhttp.proxyHost=<proxy_host> -Dhttp.proxyPort=<proxy_port> -Dhttp.proxyUser=<user>
+  -Dhttp.proxyPassword= <password> -Dhttps.proxyHost=<proxy_host> -Dhttps.proxyPort=<proxy_port>
+  ```
+
+## Server Cache Path
+
+  vscode-xml maintains a cache of the schemas (eg: XSD, DTD) that are referenced using an internet URL.
+  For instance, if you have an XML document associated with a schema that is available at `http://example.org/schemas/projectFileSchema.xsd`,
+  vscode-xml will store that schema on your computer in order to improve performance and avoid re-downloading the file.
+  The default path of this cache is: `~/.lemminx`.
+
+  Use the setting `xml.server.workDir` in order to set a custom path for this cache.
+  The path must be absolute, and works with the '~' shortcut for the home directory.
+  (eg: `~/cache/.lemminxCache`)
+
 ## File Associations
 
   Can be accessed through `xml.fileAssociations`.
@@ -34,25 +64,6 @@
   ```
 
   Please see [XSD file associations](XMLValidation#xml-file-association-with-xsd) and [DTD file associations](XMLValidation#xml-file-association-with-dtd) for more information.
-
-##  Server VM Arguments
-
-  Can be accessed through `xml.server.vmargs`.
-
-  Setting up proxy:
-
-  A proxy can be defined in the following way if there is a system proxy:
-
-  ```
-  -Djava.net.useSystemProxies=true -Dhttp.proxyUser=<user> -Dhttp.proxyPassword=<password>
-  ```
-
-   or if there is not a system proxy:
-
-  ```
-  -Dhttp.proxyHost=<proxy_host> -Dhttp.proxyPort=<proxy_port> -Dhttp.proxyUser=<user>
-  -Dhttp.proxyPassword= <password> -Dhttps.proxyHost=<proxy_host> -Dhttps.proxyPort=<proxy_port>
-  ```
 
 ## Catalogs
 
@@ -82,15 +93,6 @@
 *  info
 *  warning
 *  error
-
-## Server Cache Path
-
-Set custom path for cached schemas (eg: XSD).
-The path must be absolute, and works with the '~' shortcut for the home directory.
-
-eg: `~/cache/.lemminxCache`
-
-The default path is: `~/.lemminx`.
 
 ## Formatting
 
