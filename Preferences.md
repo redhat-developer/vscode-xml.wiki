@@ -143,4 +143,4 @@ The different options are:
 
 Here is a demonstration of the effects of the setting on hovering. The above schema is used in the example:
 
-![Changing the documentation type setting changes which text the hover shows when hovering over an element that is in a schema document](./images/preferences/HoverDocumentationQuickDemo.gif)
+![Changing the documentation type setting changes which text the hover shows when hovering over an element that is in a schema document](./images/Preferences/HoverDocumentationQuickDemo.gif)

@@ -332,9 +332,9 @@ If `xml.validation.disallowDocTypeDeclaration` is set to `true` (default is `fal
 
 Here are some examples of files with `xml.validation.disallowDocTypeDeclaration` set to true:
 
-![A DOCTYPE declared inline is marked as an error](./images/disallow-doctype/DoctypeError1.png)
+![A DOCTYPE declared inline is marked as an error](./images/Validation/DoctypeError1.png)
 
-![A reference to an external DOCTYPE is marked as an error](./images/disallow-doctype/DoctypeError2.png)
+![A reference to an external DOCTYPE is marked as an error](./images/Validation/DoctypeError2.png)
 
 ## Resolve External Entities
 
