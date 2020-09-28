@@ -1,3 +1,18 @@
+## Java Home
+
+  vscode-xml requires Java JDK (or JRE) 8 or more recent in order to run.
+
+  Java is required, because the underlying [language server](https://microsoft.github.io/language-server-protocol/), [LemMinX](https://github.com/eclipse/lemminx), uses [Apache Xerces](https://xerces.apache.org/) in order to validate XML against a schema.
+
+  Ensure that the Java path is set in either:
+  * `"xml.java.home"` in VSCode preferences
+  * `"java.home"` in VSCode preferences
+  * An environment variable `JAVA_HOME` or `JDK_HOME`
+
+  Please note:
+  * The path should end at the parent folder that contains the bin folder. As an example, use `/usr/lib/jvm/java-1.8.0` if the bin folder exists at `/usr/lib/jvm/java-1.8.0/bin`.
+  * If the path is not set, the extension will attempt to find the path to the JDK or JRE.
+
 ## File Associations
 
   Can be accessed through `xml.fileAssociations`.
