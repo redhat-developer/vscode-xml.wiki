@@ -83,7 +83,7 @@ See the [Formatting page](Formatting).
 
 ## Code Lens
 
-Use `xml.codeLens.enabled` in order to enable or disable code lens. Please see [Code Lens page](./CodeLens) for more information.
+Use `xml.codeLens.enabled` in order to enable or disable code lens. Please see [the Code Lens page](CodeLens) for more information.
 
 ## Documentation Type
 
