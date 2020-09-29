@@ -1,12 +1,12 @@
 ## Formatting
 
-### xml.format.enabled :
+### xml.format.enabled
 
   Set to `false` to disable XML formatting. Defaults to `true`.
 
 ***
 
-### xml.format.enforceQuoteStyle:
+### xml.format.enforceQuoteStyle
 
 Enforce `preferred` quote style (set by `xml.preferences.quoteStyle`) or `ignore` quote style when formatting.
 
@@ -60,7 +60,7 @@ Set to `expand` to expand empty elements during formatting.
 
 ### xml.format.preserveAttributeLineBreaks
 
-Preserve line breaks that appear before and after attributes. This setting is overridden if [xml.format.splitAttributes](Formatting#xmlformatsplitattributes-) is set to `true`. Default is `false`.
+Preserve line breaks that appear before and after attributes. This setting is overridden if [xml.format.splitAttributes](Formatting#xmlformatsplitattributes) is set to `true`. Default is `false`.
 
 If set to `true`, formatting does not change the following document:
 
@@ -145,7 +145,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
 
 ***
 
-### xml.format.splitAttributes :
+### xml.format.splitAttributes
 
   Set to `true` to split node attributes onto multiple lines during formatting. Defaults to `false`.
   Overrides the behaviour of [xml.format.preserveAttributeLineBreaks](#xmlformatpreserveattributelinebreaks)
@@ -163,7 +163,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
 
 ***
 
-### xml.format.joinCDATALines :
+### xml.format.joinCDATALines
 
   Set to `true` to join lines in CDATA content during formatting. Defaults to `false`.
   ```xml
@@ -179,7 +179,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
   ```
 ***
 
-### xml.format.preserveEmptyContent :
+### xml.format.preserveEmptyContent
 
   Set to `true` to preserve empty whitespace content.
   ```xml
@@ -193,7 +193,7 @@ If this value is set to 0, then all blank lines will be removed during formattin
   <a> </a>
   ```
 ***
-### xml.format.joinCommentLines :
+### xml.format.joinCommentLines
 
   Set to `true` to join lines in comments during formatting. Defaults to `false`.
   ```xml
@@ -237,7 +237,7 @@ If it is set to `true`, the above document becomes:
 
 ***
 
-### xml.format.spaceBeforeEmptyCloseTag :
+### xml.format.spaceBeforeEmptyCloseTag
 
   Set to `true` to insert a space before the end of self closing tags.  Defaults to `true`
   ```xml
@@ -250,7 +250,7 @@ If it is set to `true`, the above document becomes:
 
 ***
 
-### files.insertFinalNewline :
+### files.insertFinalNewline
 
   Set to `true` to insert a final newline at the end of the document.  Defaults to `false`
   ```xml
@@ -265,7 +265,7 @@ If it is set to `true`, the above document becomes:
 
 ***
 
-### files.trimFinalNewlines :
+### files.trimFinalNewlines
 
   Set to `true` to trim final newlines at the end of the document.  Defaults to `false`
   ```xml
@@ -297,7 +297,7 @@ If it is set to `true`, the above document becomes:
       weight='20' />
   </ROOT:root>
   ```
-  Note that it references two different external schemas. Additionally, the setting [`xml.format.splitAttributes`](#xmlformatsplitattributes-) will be set to true for the formatted examples in order to make the formatted result easier to see.
+  Note that it references two different external schemas. Additionally, the setting [`xml.format.splitAttributes`](#xmlformatsplitattributes) will be set to true for the formatted examples in order to make the formatted result easier to see.
 
   * When it is set to `none`, the formatter does not change the content of `xsi:schemaLocation`. The above file would not change after formatting.
 
