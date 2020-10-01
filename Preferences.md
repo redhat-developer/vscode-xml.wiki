@@ -96,11 +96,11 @@
 
 ## Formatting
 
-See the [Formatting page](Formatting).
+See the [Formatting page](Formatting#formatting).
 
 ## Code Lens
 
-Use `xml.codeLens.enabled` in order to enable or disable code lens. Please see [the Code Lens page](CodeLens) for more information.
+Use `xml.codeLens.enabled` in order to enable or disable code lens. Please see [the Code Lens page](CodeLens#code-lens) for more information.
 
 ## Documentation Type
 
