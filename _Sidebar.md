@@ -1,7 +1,1 @@
-[Home](Home)  
-* [XML Validation](XMLValidation)
-* [Preferences](Preferences)  
-* [Caching](Caching)
-* [Formatting](Formatting)
-* [Troubleshooting](Troubleshooting)
-* [Extensions](Extensions)
+[Home](Home)
